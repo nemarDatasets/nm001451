@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Ultra high-density 255-channel EEG-AAD dataset",
+  "description": "An ultra high-density EEG dataset recorded with 255 active scalp and external channels (plus a trigger channel, 1,000 Hz) from 30 normal-hearing male participants during a dichotic auditory attention decoding experiment at KU Leuven. It comprises 120 recordings totaling about 14.5 hours, converted to BIDS with anonymized BDF files, channel metadata, and trigger-derived events. The data support research on EEG miniaturization and stimulus decoding with EEG sensor networks.",
+  "methods_description": "Participants aged 22-35 performed a dichotic listening task with Dutch audiobook stimuli while 255-channel EEG was recorded with active Ag/AgCl electrodes on a Compumedics Neuroscan system at 1,000 Hz. Original Curry recordings were converted to 24-bit BDF files with dates scrubbed, and events were extracted from the trigger channel.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Mundanad Narayanan, Abhijith": {
       "orcid": "0000-0002-7201-9216",
@@ -20,6 +25,31 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "auditory attention decoding"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "dichotic listening"
+    },
+    {
+      "term": "EEG sensor networks"
+    },
+    {
+      "term": "Attention",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.4518754",
@@ -47,49 +77,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Ultra high-density 255-channel EEG-AAD dataset",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "37.41 GB (121 files)"
   ],
   "formats": [
     ".bdf",
+    ".html",
     ".json",
     ".md",
     ".tsv"
-  ],
-  "description": "An ultra high-density EEG dataset with 255 active scalp and external channels (plus a trigger channel, 1,000 Hz sampling), recorded from 30 normal-hearing male participants aged 22-35 during a dichotic auditory attention decoding experiment at KU Leuven. It comprises 120 recordings totaling about 14.5 hours. The data were collected to study EEG miniaturization limits for stimulus decoding with EEG sensor networks.",
-  "methods_description": "Participants listened to Dutch audiobook stimuli in a dichotic listening paradigm while 255-channel EEG was recorded with a Compumedics Neuroscan system at 1,000 Hz. Raw Curry recordings were converted to anonymized 24-bit BDF files with trigger-derived events.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "auditory attention decoding"
-    },
-    {
-      "term": "dichotic listening"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "EEG sensor networks"
-    },
-    {
-      "term": "Attention",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D001288"
-    }
   ],
   "source_hash": "0c59d8380b9bfe3b9b11fcded0071aad09804af712a668c2636c6ec2f78c4604"
 }
