@@ -1,0 +1,19 @@
+{
+  "TaskName": "auditoryattention",
+  "TaskDescription": "Dichotic auditory attention decoding (trial 1R, attended=right, left=part1_track2_dry, right=part1_track1_dry) with two competing narrated Dutch stories at 60 dBA",
+  "Manufacturer": "Compumedics Neuroscan",
+  "ManufacturersModelName": "SynAmps RT (255-channel active Ag/Cl, Curry 8 X)",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGReference": "common average / reference as recorded by Curry SynAmps RT",
+  "EEGPlacementScheme": "10-5",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 421.0,
+  "EEGChannelCount": 255,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 1
+}
