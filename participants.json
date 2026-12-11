@@ -1,0 +1,11 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier matching upstream S0..S29"
+  },
+  "sex": {
+    "Description": "Participant sex (30 normal-hearing males aged 22-35 reported upstream)",
+    "Levels": {
+      "M": "Male"
+    }
+  }
+}

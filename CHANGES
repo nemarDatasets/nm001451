@@ -1,0 +1,2 @@
+1.0.0 2026-12-11
+  - Converted all 120 255-channel Compumedics Neuroscan Curry recordings across 30 participants (14.5239 h) from Zenodo 10.5281/zenodo.4518754 (Version 1.1.0, CC-BY-NC-4.0) into scrubbed 24-bit BDF files with regular-Git NeuralReport QC.

@@ -1,0 +1,28 @@
+{
+  "Name": "Ultra high-density 255-channel EEG-AAD dataset",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Mundanad Narayanan, Abhijith",
+    "Zink, Rob",
+    "Bertrand, Alexander"
+  ],
+  "HowToAcknowledge": "Please cite A. Mundanad Narayanan, R. Zink, and A. Bertrand, 'EEG miniaturization limits for stimulus decoding with EEG sensor networks', Journal of Neural Engineering, vol. 18, 2021 (https://doi.org/10.1088/1741-2552/ac2629) and the Zenodo dataset (https://doi.org/10.5281/zenodo.4518754).",
+  "EthicsApprovals": [
+    "All of them signed an informed consent form approved by the KU Leuven ethical committee."
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1088/1741-2552/ac2629",
+    "https://zenodo.org/records/4518754",
+    "https://doi.org/10.5281/zenodo.4518753"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4518754",
+      "URL": "https://zenodo.org/records/4518754",
+      "Version": "1.1.0"
+    }
+  ],
+  "Version": "1.0.0"
+}

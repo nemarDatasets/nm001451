@@ -1,0 +1,15 @@
+{
+  "trial_type": {
+    "Description": "Attended ear condition during dichotic story listening",
+    "Levels": {
+      "attend_left": "Attended left ear story",
+      "attend_right": "Attended right ear story"
+    }
+  },
+  "value": {
+    "Description": "Digital trigger transition amplitude relative to baseline"
+  },
+  "sample": {
+    "Description": "Zero-based sample offset at 1000 Hz"
+  }
+}
