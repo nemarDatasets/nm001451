@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001451-blue)](https://doi.org/10.82901/nemar.nm001451)
+
 # Ultra high-density 255-channel EEG-AAD dataset
 
 ## Overview
